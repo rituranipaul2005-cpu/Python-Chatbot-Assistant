@@ -108,7 +108,7 @@ Supports four basic arithmetic operations:
 
 Clone this repository:
 
-git clone YOUR_GITHUB_REPOSITORY_LINK
+https://github.com/rituranipaul2005-cpu/Python-Chatbot-Assistant.git
 
 Open the project folder.
 
