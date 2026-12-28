@@ -116,23 +116,24 @@ Run the Python file:
 
 python chatbot.py
 
-**💻 Sample Output**
 
+### 💻 Sample Output
+
+```text
 =========================
-   CHATBOT ASSISTANT
+     CHATBOT ASSISTANT
 =========================
 
 Enter your Name: Ritu
 
-Good Evening Ritu
-Welcome to Chatbot
+Good Evening Ritu! Welcome to Chatbot.
 
 ======= MAIN MENU =======
 
 1. Chat with me
 2. Calculator
 3. Exit
-
+```
 Enter your choice: 1
 
 You: hello
